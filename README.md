@@ -11,8 +11,27 @@ This framework utilizes the parallel DMA hardware of the ESP32-S3 to drive addre
 
 ---
 
+![Hardware Prototype](https://github.com/LSatan/ESP32-S3-VPinball-LED-Software/blob/main/hardware/img/esp32s3_platine.png)
+*(Image: The first circuit board is here.)*
+
+---
+
 ![Hardware Prototype](https://github.com/LSatan/ESP32-S3-VPinball-LED-Software/blob/main/hardware/img/esp32s3_prototype.png)
 *(Image: First Hardware prototype)*
+
+---
+
+## 🛠️ PCB Fabrication & Quality
+
+The PCBs for this project were kindly sponsored by **[PCBWay](https://www.pcbway.com)**. This is my genuine, unfiltered experience with their service and product quality:
+
+* **Customer Service & Verification:** Before production, they sent a photo of the PCB for a final check to ensure everything was correct. That level of communication and care is fantastic.
+* **Packaging & Delivery:** The boards arrived extremely well and securely packaged, with zero damage or issues.
+* **Manufacturing & Dimensions:** The dimensions are spot-on, and the physical boards look and feel exceptionally high-quality. 
+* **SMT Assembly:** I chose the partial SMT assembly service, having the factory place all surface-mount components. The SMD parts were placed with impressive precision.
+* **Hand Soldering:** Soldering the remaining components—such as the ESP32-S3, the W5500 Lite module, the level shifters, and the screw terminals—was smooth and completely hassle-free.
+
+Everything works perfectly. If you are looking for a reliable board house with great service and top-tier quality for your hardware projects, I can fully recommend them based on this build!
 
 ---
 
